@@ -12,4 +12,5 @@ My personal website can be found [here](https://davidsunok.github.io/).<br />
 ### Selected work
 
 - **[INTACT](https://github.com/zju3dv/INTACT-JEPA)** — Isomorphic Intent-to-Action Learning for Search-Free World Models.
+- **[SADL](https://github.com/zju3dv/SADL)** — A regularizer that counters representation collapse when the encoder supplies less variation than the projector demands.
 - **[CLEAR-LeWM](https://github.com/DavidSunok/CLEAR-LeWM)** — Auditable evaluation protocols for LeWM-compatible latent world models.
